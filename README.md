@@ -50,15 +50,15 @@ These findings suggest that study hours had a stronger linear association with a
 
 ### 1. Study Hours vs. Average Score
 
-![Study Hours vs Performance](images/study_hours_vs_performance.png)
+![Study Hours vs Performance](study_hours_vs_performance.png)
 
 ### 2. Attendance vs. Average Score
 
-![Attendance vs Performance](images/attendance_vs_performance.png)
+![Attendance vs Performance](attendance_vs_performance.png)
 
 ### 3. Subject Performance
 
-![Subject Performance](images/subject_performance.png)
+![Subject Performance](subject_performance.png)
 
 ## Limitations
 
