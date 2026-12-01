@@ -30,3 +30,13 @@ The dataset is simulated and does not represent actual student records. Correlat
 
 ## Learning Outcomes
 This project helped develop practical skills in Python programming, statistical analysis, data interpretation, and visualization.
+## Visualizations
+
+### Study Hours vs Average Score
+![Study Hours](images/study_hours_vs_performance.png)
+
+### Attendance vs Average Score
+![Attendance](images/attendance_vs_performance.png)
+
+### Subject Performance
+![Subject Performance](images/subject_performance.png)
